@@ -1,0 +1,39 @@
+
+
+*******************************************************************************
+Sat Nov 28 12:47:42 2026
+
+
+FIT:    data read from datafile using ($2/L0):($4/A0)
+        format = x:z
+        x range restricted to [0.00200000 : 0.00300000]
+        #datapoints = 6
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x) = E*x + b
+fitted parameters initialized with current variable values
+
+Warning: Initial value of parameter 'b' is zero.
+iter      chisq       delta/lim  lambda   E             b            
+   0 8.7919698156e+03   0.00e+00  1.78e+00    1.000000e+03   1.000000e-30
+BREAK: Singular matrix in Invert_RtR
+
+*******************************************************************************
+Sat Nov 28 12:48:44 2026
+
+
+FIT:    data read from datafile using ($2/L0):($4/A0)
+        format = x:z
+        x range restricted to [0.00200000 : 0.00300000]
+        #datapoints = 6
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x) = E*x + b
+fitted parameters initialized with current variable values
+
+Warning: Initial value of parameter 'b' is zero.
+iter      chisq       delta/lim  lambda   E             b            
+   0 8.7919698156e+03   0.00e+00  1.78e+00    1.000000e+03   1.000000e-30
+BREAK: Singular matrix in Invert_RtR
