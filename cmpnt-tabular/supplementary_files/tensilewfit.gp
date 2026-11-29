@@ -10,7 +10,7 @@ A0 = 63.1
 L0 = 88.0
 
 # Inset limits
-strain_max = 0.005
+strain_max = 0.008
 
 # Linear regression limits
 fit_min = 0.002
@@ -20,8 +20,8 @@ fit_max = 0.003
 f(x) = E*x + b
 
 # Initial guesses
-E = 1000
-b = 0
+E = 2e5
+b = -0.002*E
 
 # Perform linear regression
 fit [fit_min:fit_max] f(x) \
@@ -29,7 +29,6 @@ fit [fit_min:fit_max] f(x) \
 
 # Display modulus in MPa and GPa
 print "Young's modulus = ", E, " MPa"
-print "Young's modulus = ", E/1000.0, " GPa"
 print "Intercept = ", b, " MPa"
 
 # Terminal
@@ -45,6 +44,7 @@ set tics scale 0.8
 
 set style line 1 lc rgb "#0072B2" lw 1.5
 set style line 2 lc rgb "red" lw 2.0
+set style line 3 lc rgb "red" lw 2.0
 
 set multiplot
 
@@ -57,7 +57,9 @@ set yrange [0:*]
 
 plot datafile using ($2/L0):($4/A0) \
      with lines ls 1 \
-     title "Experimental data"
+     title "Experimental data", \
+     [fit_min-0.002:fit_max+0.002] f(x) \
+     with lines ls 2 title "Linear fit"
 
 # ------------------------------------------------
 # Inset: Elastic region
@@ -89,8 +91,10 @@ set label 2 sprintf("sigma = %.2f eps %+.2f", E, b) \
 
 # Experimental curve and regression line
 plot datafile using ($2/L0):($4/A0) \
-     with lines ls 1 title "Experimental data", \
-     [fit_min:fit_max] f(x) \
-     with lines ls 2 title "Linear fit"
+     with lines ls 1 notitle, \
+     [fit_min-0.002:fit_max+0.004] f(x) \
+     with lines ls 2 notitle, \
+     [fit_min-0.002:fit_max+0.005] f(x-0.002) \
+     with lines ls 2 notitle
 
 unset multiplot

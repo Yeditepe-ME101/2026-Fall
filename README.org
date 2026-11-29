@@ -38,7 +38,15 @@
 | Computer-Based Learning                        |  15 |
 | (Final) Oral Presentation                      |  10 |
 | (Final) Peer Evaluation of Experiment Analysis |  10 |
-
+* Teamwork
+- Students will be encouraged to work in teams througout the semester.
+- The teams initiated at the first weeks will be retained unless an unsolvable dispute arises in the team.
+- Students who are not members of any teams will receive an FF grade (unless they get an FA due to failure of attendance).
+- Teams are expected to distribute the work load evenly, by assigning members with the following roles: Analyst, Speaker, Secretary, Manager.
+- There may be only one manager.
+- The manager will also undertake one of the remaining roles.
+- During the Final Presentation at end of the semester, team members will be asked/expected to provide proof-of-work which will account for half of the presentation grade.
+- The remaining half will be awarded to the quality of the presentation delivered by the Speaker.
 * Weekly outline
 #+REVEAL_HTML: <div style="font-size: 80%;">
 |  Week | [[file:ME101_speakers-Fall26.png][Speakers]] (Seminar)       | Laboratory Session             |
@@ -57,7 +65,6 @@
 |    11 | Bilgehan İşbilir (ME'12) | 1.1 Poster Workshop            |
 |    12 | İrem Ayyıldız (ME'20)    | 1.2 Getting it All Together    |
 |    13 | Ömer Faruk Büyükkaya     | 6.2 Presentation               |
-
 * Resources
 #+REVEAL_HTML: <div style="font-size: 60%;">
 #+ATTR_REVEAL: :frag (appear appear appear ...)
