@@ -49,7 +49,9 @@ Describe the workshop and give groups 40-45 minutes to outline their experiment 
 2. Find the lines that define the professor and author(s), and make required changes reflecting your group members.
 3. Make section headings for the experiment background, theory, method, data, data analysis, and discussion.
 4. Take an image of the data obtained from the Tracker.
-5. Nake a gnuplot image that you can use in your report, include the data fit line along with the data itself.
+
+#+REVEAL: split   
+5. Make a gnuplot image that you can use in your report, include the data fit line along with the data itself.
 6. Investigate the references.bib file, and create new entries for your report references.
 7. Make sure you have at least one equation, one table and one figure, and to cite them in your manuscript.
 8. Provide the scripts used in the data analysis in the Appendix.
