@@ -17,39 +17,48 @@
 * Engineering Report Writing
 #+ATTR_REVEAL: :frag (appear)
 Various local resources are available from the Yulearn course pages 
-#+ATTR_REVEAL: :frag (appear appear appear ...)
-
 ** [[https://yulearn.yeditepe.edu.tr/pluginfile.php/1028867/mod_folder/content/0/EngineeringReportAnatomy.pdf?forcedownload=1][Anatomy of an Engineering Report]]
 #+ATTR_REVEAL: :frag (appear)
 Review of the linked presentation
 Duration: 5-7 minute
-
-** [[https://yulearn.yeditepe.edu.tr/pluginfile.php/1028867/mod_folder/content/0/ScientificReportElements.pdf?forcedownload=1][Elements of a Scientific Report]] 
+** [[https://yulearn.yeditepe.edu.tr/pluginfile.php/1028867/mod_folder/content/0/ScientificReportElements.pdf?forcedownload=1][Elements of a Report]] 
 #+ATTR_REVEAL: :frag (appear)
 Review of the linked presentation
 Duration: 5-7 minute
 * Typesetting using LaTeX
-#+ATTR_REVEAL: :frag (appear)
 Visit some important references (1-2 minutes each):
-#+ATTR_REVEAL: :frag (appear appear appear ...)
+#+ATTR_REVEAL: :frag (appear)
 - [[https://latex.org/forum/][The Latex Community Discussion Forum]]
 - [[https://tug.org/begin.html][Getting started with TeX, LaTeX, and friends]]
 - [[https://www.latex-project.org/][The LaTeX Project]]
 - [[https://www.youtube.com/watch?v=y8y_KIs9JLs][Tutorial for writing lab reports in LaTeX and Overleaf]], Andrew Falkowski
 - [[https://www.youtube.com/watch?v=FXujG7c9p8g][Latex Tutorial 0 of 11: Introduction, Preface]], Alex Baran Harper
-
 ** [[https://www.overleaf.com][Overleaf, Online LaTeX Editor]]
-#+ATTR_REVEAL: :frag (appear)
 A viable option (the free version)
-#+ATTR_REVEAL: :frag (appear appear appear ...)
-- Start your experiment report as a group by copying the minimal example provided [[https://www.overleaf.com/read/vnvpczskjydh#efda08][here]]. Let the secretary do this work.
-
-* Classwork: Compiling the Report from the Data
 #+ATTR_REVEAL: :frag (appear)
-Describe the assignment and give groups 40-45 minutes to complete the assignment in class.
-** [[./writing-assignment.html][Report Writing Assignment]]
-
+- Start your experiment report as a group by copying the minimal example provided [[https://www.overleaf.com/read/vnvpczskjydh#efda08][here]]. Let the Team Secretary manage this.
+* Classwork: Compiling the Report from the Data
+Describe the workshop and give groups 40-45 minutes to outline their experiment report.
+** Writing Workshop
+*** 1. Open an account in Overleaf.
+1. Go to [[https://www.overleaf.com]].
+2. Create a new account linked to your student email.
+3. Login to your new Overleaf account.
+*** 2. Create a copy of the report template.
+1. Make a copy of this minimal example provided above and rename it, e.g. "me101-report-groupID"
+2. Find the lines that define the professor and author(s), and make required changes reflecting your group members.
+3. Make section headings for the experiment background, theory, method, data, data analysis, and discussion.
+4. Take an image of the data obtained from the Tracker.
+5. Nake a gnuplot image that you can use in your report, include the data fit line along with the data itself.
+6. Investigate the references.bib file, and create new entries for your report references.
+7. Make sure you have at least one equation, one table and one figure, and to cite them in your manuscript.
+8. Provide the scripts used in the data analysis in the Appendix.
+9. Don't forget to include citations to your references. 
+*** 3. Compile the document (LaTeX only)
+1. Click on the =Compile= button in Overleaf.
+2. This will compile your =main.tex= file, and displayed the resulting PDF in the viewer.
+3. Error are also shown in a separate tab above the viewer window.
 * Questions for next session
 Ask *AI*:
-#+ATTR_REVEAL: :frag (appear appear appear ...)
+#+ATTR_REVEAL: :frag (appear)
 - Which CAD system would you recommend for teaching CAD to K-12 or freshman undergrads?
