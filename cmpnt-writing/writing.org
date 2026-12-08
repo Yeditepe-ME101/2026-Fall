@@ -37,30 +37,79 @@ Visit some important references (1-2 minutes each):
 A viable option (the free version)
 #+ATTR_REVEAL: :frag (appear)
 - Start your experiment report as a group by copying the minimal example provided [[https://www.overleaf.com/read/vnvpczskjydh#efda08][here]]. Let the Team Secretary manage this.
-* Classwork: Compiling the Report from the Data
+* Classwork: Workshop - Creating a Template
+Compiling the Report from the Data
 Describe the workshop and give groups 40-45 minutes to outline their experiment report.
-** Writing Workshop
-*** 1. Open an account in Overleaf.
+** 1. Open an account in Overleaf.
 1. Go to [[https://www.overleaf.com]].
 2. Create a new account linked to your student email.
 3. Login to your new Overleaf account.
-*** 2. Create a copy of the report template.
+** 2. Create a copy of the report template.
 1. Make a copy of this minimal example provided above and rename it, e.g. "me101-report-groupID"
 2. Find the lines that define the professor and author(s), and make required changes reflecting your group members.
 3. Make section headings for the experiment background, theory, method, data, data analysis, and discussion.
-4. Take an image of the data obtained from the Tracker.
-
-#+REVEAL: split   
+4. Take an image of the data obtained from Tracker.
 5. Make a gnuplot image that you can use in your report, include the data fit line along with the data itself.
 6. Investigate the references.bib file, and create new entries for your report references.
 7. Make sure you have at least one equation, one table and one figure, and to cite them in your manuscript.
 8. Provide the scripts used in the data analysis in the Appendix.
 9. Don't forget to include citations to your references. 
-*** 3. Compile the document (LaTeX only)
+** 3. Compile the document.
 1. Click on the =Compile= button in Overleaf.
 2. This will compile your =main.tex= file, and displayed the resulting PDF in the viewer.
 3. Error are also shown in a separate tab above the viewer window.
+* Classwork 2: Workshop - Use AI in Writing
+** A New AI Tool to Try
+#+ATTR_REVEAL: :frag (appear)
+- A new writing assistant, https://app.jenni.ai, is available for a trial period.
+- Login to it using the (Continue with Google) link (and your school email).
+- Choose student and create an account.
+** Rules
+You are expected to use jenni.ai as an assistant
+  | Allowed                                               | Not allowed                                  |
+  |-------------------------------------------------------+----------------------------------------------|
+  | Writing coach: structure, clarity, section logic      | Generating the report from scratch           |
+  | Literature locator: find and verify sources           | Inventing citations or "typical" results     |
+  | Critique partner: "does this sentence match my data?" | Supplying numbers the student didn't measure |
+** More Rules
+- Numbers come from you. If a number appears in your report that is not in your CSV, your Tracker output, or a cited source, it is a fabrication — no matter who typed it.
+- Verify every citation. Open the source. Find the sentence. If it isn't there, the citation goes.
+- You must be able to defend every sentence. If you cannot explain it in a two-minute conversation, delete it and write it yourself.
+- Disclose. Complete the statement below and include it at the end of your report.
+** Working with AI on Your Lab Report
+- Particle Dynamics + Tracker Video Analysis — Student Handout
+- What this tool is for: structure, clarity, critique, and finding sources.
+- What it is not for: producing your report, your numbers, or your physics.
+- Your Tracker CSV is the only source of truth for data.
+- Fill in every bracket before you send a prompt.
+** Generation — Fill in Five Prompts
+Each prompt round will take around 10 minutes
+*** Prompt 1 — Results (data in, data out)
+"I ran [experiment name] and tracked a [object] in Tracker. Here is a sample of my data: [paste 8–10 rows of time, x, y]. Here is my fitted [line/curve] and its R² = [value]. Help me write a Results subsection that describes only these numbers. Do not add any number I have not given you."
+*** Prompt 2 — Procedure (repeatability test)
+"Here is my draft procedure: [paste]. A reader who has never used Tracker should be able to repeat my experiment exactly. What is missing, out of order, or assumed? List the gaps as questions for me to answer."
+*** Prompt 3 — Uncertainty and limitations (let it ask, not assume)
+"My Tracker data got noisier after [frame/time]. My recording setup was [camera position, frame rate, lighting, calibration method]. Help me write a Limitations paragraph about tracking uncertainty. Ask me questions first — do not assume causes I have not described."
+*** Prompt 4 — Introduction and citations (course sources only)
+"Here is my Introduction draft: [paste]. My course readings are in my library. Which of my claims need a citation? For each, tell me whether you can find a source in my library, and quote the sentence that supports it."
+*** Prompt 5 — The honest check (no rewriting)
+"Do not rewrite this. List the three sentences where my language claims more than my data supports, quote each one, and explain what my data actually shows: [paste section]."
+** Finalize — AI-Use Disclosure Statement
+*AI Use Disclosure*
+
+I used an AI writing assistant in the preparation of this report. It was used for the following sections and tasks: [list sections — e.g., "Results subsection wording," "Procedure clarity review," "Limitations paragraph"].
+
+I used the following prompts/requests: [summarize, one line each].
+
+I made the following changes to its output: [e.g., "rewrote the Results paragraph to match my table," "removed two sentences the data did not support," "replaced a suggested source I could not verify"].
+
+All experimental data, calculations, and figures are my own and come from my Tracker analysis. All citations were checked against the original sources. I can explain and defend every sentence in this report.
+
+Before you submit: does every number trace to your data? Is every citation verified? Is the disclosure complete? If any answer is no, the report is not finished.
+
+** Provide Feedback About jenni.ai
+https://bilgimerkezi.yeditepe.edu.tr/deneme-veri-tabani-degerlendirme-formu
 * Questions for next session
 Ask *AI*:
 #+ATTR_REVEAL: :frag (appear)
-- Which CAD system would you recommend for teaching CAD to K-12 or freshman undergrads?
+- Can you help me convert a report written in LaTeX, to a poster?
