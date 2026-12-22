@@ -1,0 +1,574 @@
+
+\documentclass[final]{beamer}
+
+% ============================================================
+% ME101 - A1 SCIENTIFIC POSTER TEMPLATE
+% Static and Dynamic Determination of the Spring Constant
+% ============================================================
+
+\usepackage[
+    size=a1,
+    orientation=portrait,
+    scale=1.0
+]{beamerposter}
+
+\usetheme{default}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{array}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usepackage{xcolor}
+\usepackage{ragged2e}
+
+\pgfplotsset{compat=1.18}
+
+% ============================================================
+% COLOR PALETTE
+% ============================================================
+
+\definecolor{YeditepeBlue}{RGB}{20,65,115}
+\definecolor{AccentRed}{RGB}{190,55,55}
+\definecolor{LightBlue}{RGB}{232,240,248}
+\definecolor{DarkGray}{RGB}{55,55,55}
+\definecolor{LightGray}{RGB}{245,247,249}
+
+\setbeamercolor{normal text}{fg=DarkGray,bg=white}
+\setbeamercolor{block title}{fg=white,bg=YeditepeBlue}
+\setbeamercolor{block body}{fg=DarkGray,bg=LightGray}
+\setbeamercolor{block alerted title}{fg=white,bg=AccentRed}
+\setbeamercolor{block alerted body}{fg=DarkGray,bg=LightGray}
+
+\setbeamerfont{block title}{size=\Large,series=\bfseries}
+\setbeamerfont{block body}{size=\large}
+
+\setbeamertemplate{navigation symbols}{}
+
+% ============================================================
+% TITLE INFORMATION
+% ============================================================
+
+\title{Static and Dynamic Determination of the Spring Constant}
+
+\author{
+    Group Name\\
+    Student Name 1 \qquad Student Name 2 \qquad Student Name 3
+}
+
+\institute{
+    Yeditepe University\\
+    Faculty of Engineering and Natural Sciences\\
+    Department of Mechanical Engineering\\
+    ME101 -- Introduction to Mechanical Engineering
+}
+
+% ============================================================
+% DOCUMENT
+% ============================================================
+
+\begin{document}
+
+\begin{frame}[t]
+
+% ============================================================
+% HEADER
+% ============================================================
+
+\begin{columns}[c,totalwidth=\textwidth]
+
+    % Yeditepe university logo
+    \begin{column}{0.13\textwidth}
+        \centering
+        \includegraphics[]{yeditepe-universitesi.png}
+    \end{column}
+
+    \begin{column}{0.85\textwidth}
+        \centering
+
+        {\Large\bfseries YEDITEPE UNIVERSITY}\\[2mm]
+
+        {\large Faculty of Engineering and Natural Sciences}\\
+        {\large Department of Mechanical Engineering}\\[3mm]
+
+        {\Large\bfseries ME101 -- Introduction to Mechanical Engineering}\\[5mm]
+
+        {\Huge\bfseries\color{YeditepeBlue}
+        Static and Dynamic Determination of the Spring Constant}\\[4mm]
+
+        {\Large Group Name}\\[2mm]
+
+        {\large Student Name 1 \quad Student Name 2 \quad Student Name 3}
+
+    \end{column}
+
+\end{columns}
+
+\vspace{5mm}
+\begin{tikzpicture}
+    \draw[YeditepeBlue,line width=3pt] (0,0) -- (\textwidth,0);
+\end{tikzpicture}
+\vspace{5mm}
+
+% ============================================================
+% THREE-COLUMN LAYOUT
+% ============================================================
+
+\begin{columns}[t,totalwidth=\textwidth]
+
+% ============================================================
+% COLUMN 1
+% ============================================================
+
+\begin{column}{0.32\textwidth}
+
+\begin{block}{1. Background and Theory}
+
+\justifying
+
+A spring is an elastic mechanical element that deforms under an
+applied force. Within its linear elastic region, the relationship
+between the applied force and displacement is described by
+Hooke's Law.
+
+\begin{equation}
+    F=kx
+\end{equation}
+
+where:
+
+\begin{itemize}
+    \item $F$ is the applied force (N),
+    \item $k$ is the spring constant (N/m),
+    \item $x$ is the spring extension (m).
+\end{itemize}
+
+The spring constant represents the stiffness of the spring.
+
+\vspace{3mm}
+
+For a mass attached to a spring, the ideal oscillation period is:
+
+\begin{equation}
+    T=2\pi\sqrt{\frac{m}{k}}
+\end{equation}
+
+Rearranging:
+
+\begin{equation}
+    k=\frac{4\pi^2m}{T^2}
+\end{equation}
+
+In this experiment, static and dynamic methods are used to
+determine and compare the spring constant.
+
+\end{block}
+
+% ------------------------------------------------------------
+
+\begin{block}{2. Experimental Apparatus}
+
+\justifying
+
+The experimental setup consists of a vertical spring attached
+to a support structure and a suspended mass.
+
+The displacement of the oscillating mass is recorded using a
+camera and analyzed with Tracker software.
+
+\vspace{4mm}
+
+\begin{center}
+
+\begin{tikzpicture}[scale=1.15]
+
+    % Support
+    \draw[very thick] (-1.5,3.6) -- (1.5,3.6);
+    \draw[thick] (-1.2,3.6) -- (-1.2,4.0);
+    \draw[thick] (1.2,3.6) -- (1.2,4.0);
+    \draw[fill=gray!25] (-1.5,4.0) rectangle (1.5,4.2);
+
+    % Spring
+    \draw[thick,decorate,
+        decoration={coil,aspect=0.5,segment length=4mm,amplitude=3mm}]
+        (0,3.6) -- (0,1.6);
+
+    % Mass
+    \draw[thick,fill=LightBlue]
+        (-0.45,0.65) rectangle (0.45,1.6);
+
+    \node at (0,1.1) {\Large $m$};
+
+    % Displacement arrow
+    \draw[<->,thick,AccentRed] (0.85,1.6) -- (0.85,2.7);
+    \node[right] at (0.9,2.2) {$x$};
+
+    % Labels
+    \node[left] at (-0.5,3.0) {Spring};
+    \node[right] at (0.5,1.0) {Mass};
+
+    % Ground line
+    \draw[thick] (-1.7,0.5) -- (1.7,0.5);
+
+\end{tikzpicture}
+
+\end{center}
+
+\begin{itemize}
+    \item Helical spring
+    \item Suspended masses
+    \item Support stand
+    \item Measuring equipment
+    \item Camera and Tracker software
+\end{itemize}
+
+\end{block}
+
+% ------------------------------------------------------------
+
+\begin{block}{3. Experimental Procedure}
+
+\textbf{Static measurement}
+
+\begin{enumerate}
+    \item Measure the initial spring length.
+    \item Attach different masses to the spring.
+    \item Record the corresponding extension.
+    \item Calculate the applied force.
+    \item Determine the slope of the force--extension graph.
+\end{enumerate}
+
+\vspace{3mm}
+
+\textbf{Dynamic measurement}
+
+\begin{enumerate}
+    \item Attach a mass to the spring.
+    \item Displace the mass and release it.
+    \item Record the oscillatory motion.
+    \item Track the vertical displacement using Tracker.
+    \item Determine the oscillation period.
+\end{enumerate}
+
+\end{block}
+
+\end{column}
+
+% ============================================================
+% COLUMN 2
+% ============================================================
+
+\begin{column}{0.32\textwidth}
+
+\begin{block}{4. Experimental Results}
+
+\textbf{Static measurement results}
+
+The following table illustrates the relationship between
+applied mass, force, and spring extension.
+
+\vspace{3mm}
+
+\begin{center}
+
+\renewcommand{\arraystretch}{1.5}
+
+\begin{tabular}{ccc}
+\toprule
+Mass (kg) & Force (N) & Extension (m)\\
+\midrule
+0.05 & 0.491 & 0.025\\
+0.10 & 0.981 & 0.049\\
+0.15 & 1.472 & 0.074\\
+0.20 & 1.962 & 0.098\\
+0.25 & 2.453 & 0.123\\
+\bottomrule
+\end{tabular}
+
+\end{center}
+
+\vspace{3mm}
+
+\textbf{Dynamic measurement results}
+
+The displacement of the suspended mass was recorded as a
+function of time.
+
+The measured data were analyzed to determine the oscillation
+period and damping behavior.
+
+\vspace{1em}
+\begin{tikzpicture}
+
+\begin{axis}[
+    width=0.95\linewidth,
+    height=8cm,
+    xlabel={Time (s)},
+    ylabel={Displacement (m)},
+    xmin=0,
+    xmax=5,
+    ymin=-0.055,
+    ymax=0.055,
+    grid=major,
+    major grid style={gray!30},
+    axis line style={black},
+    tick label style={font=\small},
+    label style={font=\large},
+    legend style={
+        font=\small,
+        at={(0.97,0.97)},
+        anchor=north east,
+        draw=none,
+        fill=white
+    },
+    legend cell align=left
+]
+
+% Fitted damped oscillation
+\addplot[
+    red,
+    very thick,
+    domain=0:5,
+    samples=250
+]
+{0.05*exp(-0.35*x)*cos(deg(2*pi*1.2*x))};
+
+\addlegendentry{Fitted function}
+
+% Experimental data
+\addplot[
+    only marks,
+    mark=*,
+    mark size=2.5pt,
+    black
+]
+coordinates {
+(0.00,0.050)
+(0.20,0.006)
+(0.40,-0.032)
+(0.60,-0.019)
+(0.80,0.018)
+(1.00,0.028)
+(1.20,-0.003)
+(1.40,-0.024)
+(1.60,-0.010)
+(1.80,0.015)
+(2.00,0.016)
+(2.20,-0.004)
+(2.40,-0.012)
+(2.60,-0.006)
+(2.80,0.009)
+(3.00,0.008)
+(3.20,-0.004)
+(3.40,-0.006)
+(3.60,-0.003)
+(3.80,0.004)
+(4.00,0.003)
+(4.20,-0.002)
+(4.40,-0.002)
+(4.60,0.001)
+(4.80,0.001)
+(5.00,-0.001)
+};
+
+\addlegendentry{Experimental data}
+
+\end{axis}
+\end{tikzpicture}
+
+\small
+Figure 1. Displacement of the suspended mass as a function of time.
+Black markers represent experimental measurements; the red curve
+represents the fitted damped oscillation function.
+
+\end{block}
+
+% ------------------------------------------------------------
+
+\begin{block}{5. Data Analysis}
+
+For a damped spring--mass system, displacement can be modeled as:
+
+\begin{equation}
+x(t)=A e^{-\beta t}\cos(\omega_d t+\phi)
+\end{equation}
+
+where:
+
+\begin{itemize}
+    \item $A$ is the initial amplitude,
+    \item $\beta$ is the damping coefficient,
+    \item $\omega_d$ is the damped angular frequency,
+    \item $\phi$ is the phase angle.
+\end{itemize}
+
+The oscillation period can be determined from:
+
+\begin{equation}
+T=\frac{2\pi}{\omega_d}
+\end{equation}
+
+The dynamic spring constant is then calculated using:
+
+\begin{equation}
+k_{\mathrm{dynamic}}=\frac{4\pi^2m}{T^2}
+\end{equation}
+
+\end{block}
+
+\end{column}
+
+% ============================================================
+% COLUMN 3
+% ============================================================
+
+\begin{column}{0.32\textwidth}
+
+\begin{block}{6. Sample Calculations}
+
+\textbf{Static method}
+
+The spring constant is obtained from the slope of the
+force--extension relationship.
+
+\begin{equation}
+k_{\mathrm{static}}=\frac{\Delta F}{\Delta x}
+\end{equation}
+
+For example, using the illustrative values:
+
+\[
+k_{\mathrm{static}}
+=
+\frac{2.453-0.491}{0.123-0.025}
+\]
+
+\[
+k_{\mathrm{static}}\approx 20.0\ \mathrm{N/m}
+\]
+
+\vspace{3mm}
+
+\textbf{Dynamic method}
+
+For an illustrative mass of $m=0.10$ kg and period
+$T=0.444$ s:
+
+\[
+k_{\mathrm{dynamic}}
+=
+\frac{4\pi^2(0.10)}{(0.444)^2}
+\]
+
+\[
+k_{\mathrm{dynamic}}\approx 20.0\ \mathrm{N/m}
+\]
+
+\end{block}
+
+% ------------------------------------------------------------
+
+\begin{block}{7. Error Analysis and Discussion}
+
+\justifying
+
+The experimental results may differ from the theoretical
+predictions due to several factors.
+
+Possible sources of error include:
+
+\begin{itemize}
+    \item Uncertainty in mass measurements.
+    \item Errors in measuring spring extension.
+    \item Video tracking and pixel calibration errors.
+    \item Air resistance and mechanical damping.
+    \item Non-ideal spring behavior.
+    \item Uncertainty in determining the oscillation period.
+\end{itemize}
+
+The relative difference between static and dynamic results
+can be calculated as:
+
+\begin{equation}
+\%\text{ Difference}=
+\frac{|k_s-k_d|}{(k_s+k_d)/2}\times100
+\end{equation}
+
+A comparison of the two methods helps evaluate the consistency
+of the experimental results.
+
+\end{block}
+
+% ------------------------------------------------------------
+
+\begin{block}{8. Conclusion}
+
+\justifying
+
+The spring constant was determined using both static and
+dynamic experimental methods.
+
+The static method was based on the force--extension relationship,
+whereas the dynamic method used the oscillation period of a
+suspended mass.
+
+The results indicate that both methods can be used to estimate
+the stiffness of a spring. Differences between the calculated
+values may be attributed to measurement uncertainty, damping,
+and non-ideal experimental conditions.
+
+\end{block}
+
+% ------------------------------------------------------------
+
+\begin{block}{References}
+
+\begin{enumerate}
+    \item ME101 Laboratory Notes, Yeditepe University.
+    \item Halliday, Resnick and Walker, Fundamentals of Physics.
+    \item Tracker Video Analysis and Modeling Tool.
+\end{enumerate}
+
+\end{block}
+
+% ------------------------------------------------------------
+\begin{block}{Appendix. Proof of Data}
+\includegraphics[width=5cm]{qrcode_mdbf}  
+\end{block}
+
+
+\begin{alertblock}{Acknowledgement}
+
+This project was conducted as part of ME101 -- Introduction to
+Mechanical Engineering at Yeditepe University.
+
+\end{alertblock}
+
+\end{column}
+
+\end{columns}
+
+% ============================================================
+% FOOTER
+% ============================================================
+
+\vfill
+
+\begin{center}
+    \color{YeditepeBlue}
+    \rule{\textwidth}{2pt}
+
+    \vspace{3mm}
+
+    {\Large\bfseries ME101 -- Introduction to Mechanical Engineering}
+
+    {\large Yeditepe University}
+
+\end{center}
+
+\end{frame}
+
+\end{document}

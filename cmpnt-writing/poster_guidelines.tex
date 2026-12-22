@@ -1,0 +1,731 @@
+
+\documentclass[aspectratio=169,11pt]{beamer}
+
+% ------------------------------------------------
+% ME101 - Poster Preparation Guidelines
+% ------------------------------------------------
+
+\usetheme{Madrid}
+\usecolortheme{default}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usepackage{listings}
+\usepackage{xcolor}
+
+\pgfplotsset{compat=1.18}
+
+% ------------------------------------------------
+% Colors and presentation settings
+% ------------------------------------------------
+
+\definecolor{YeditepeBlue}{RGB}{20,65,115}
+\definecolor{AccentRed}{RGB}{190,55,55}
+\definecolor{LightBlue}{RGB}{225,237,247}
+
+\setbeamercolor{structure}{fg=YeditepeBlue}
+\setbeamercolor{frametitle}{bg=YeditepeBlue,fg=white}
+\setbeamercolor{title}{fg=YeditepeBlue}
+\setbeamertemplate{navigation symbols}[default]
+
+\lstset{
+    basicstyle=\ttfamily\scriptsize,
+    breaklines=true,
+    frame=single,
+    backgroundcolor=\color{LightBlue},
+    keywordstyle=\color{YeditepeBlue}\bfseries,
+    commentstyle=\color{gray},
+    showstringspaces=false
+}
+
+% ------------------------------------------------
+% Official course information
+% ------------------------------------------------
+
+\title[ME101 Poster Preparation]{Poster Presentation Guidelines}
+\subtitle{Scientific Poster Design and LaTeX Preparation}
+
+\author{Department of Mechanical Engineering}
+
+\institute{
+    Yeditepe University\\
+    Faculty of Engineering and Natural Sciences\\
+    Department of Mechanical Engineering\\
+    ME101 -- Introduction to Mechanical Engineering
+}
+
+\date{Poster Preparation Session}
+
+% ------------------------------------------------
+% Document
+% ------------------------------------------------
+
+\begin{document}
+
+% ------------------------------------------------
+\begin{frame}
+    \titlepage
+\end{frame}
+
+% ------------------------------------------------
+\begin{frame}{Learning Objectives}
+
+By the end of this session, you should be able to:
+
+\begin{itemize}
+    \item Explain the purpose and structure of a scientific poster.
+    \item Organize experimental results into a clear visual narrative.
+    \item Select appropriate figures, tables, and graphs.
+    \item Apply basic scientific poster design principles.
+    \item Use essential LaTeX commands in Overleaf.
+    \item Modify an A1 poster template using the \texttt{beamerposter} package.
+\end{itemize}
+
+\end{frame}
+
+% ------------------------------------------------
+\begin{frame}{What Is a Scientific Poster?}
+
+A scientific poster is a visual summary of a technical or experimental study.
+
+\begin{block}{Main purpose}
+Communicate the objective, methodology, results, and conclusions of a study
+quickly and clearly.
+\end{block}
+
+A good poster should:
+
+\begin{itemize}
+    \item Present a clear scientific message.
+    \item Guide the reader through the study.
+    \item Use figures and graphs to communicate information.
+    \item Avoid unnecessary text.
+    \item Remain readable from a reasonable viewing distance.
+\end{itemize}
+
+\end{frame}
+
+% ------------------------------------------------
+\begin{frame}{Your ME101 Poster}
+
+Your poster should summarize the experimental study on the static and
+dynamic determination of the spring constant.
+
+The poster is expected to include:
+
+\begin{enumerate}
+    \item Experimental background and theory.
+    \item Experimental apparatus.
+    \item Experimental procedure.
+    \item Motion capture results.
+    \item Data analysis and calculations.
+    \item Error analysis and discussion.
+    \item Conclusions.
+\end{enumerate}
+
+\begin{alertblock}{Important}
+The poster should communicate your own experimental work and results.
+Do not simply copy the laboratory procedure or theoretical background.
+\end{alertblock}
+
+\end{frame}
+
+% ------------------------------------------------
+\begin{frame}{Poster Format and Dimensions}
+
+\begin{columns}[T]
+    \column{0.55\textwidth}
+
+    \textbf{Required format}
+
+    \begin{itemize}
+        \item Paper size: A1
+        \item Dimensions: 84.1 $\times$ 59.4 cm
+        \item Orientation: Portrait recommended
+        \item Margins: Maximum 1 cm
+        \item Layout: Two or three columns
+    \end{itemize}
+
+    \column{0.4\textwidth}
+
+    \centering
+    \begin{tikzpicture}[scale=0.75]
+        \draw[thick,fill=LightBlue] (0,0) rectangle (3.2,4.5);
+        \draw[fill=YeditepeBlue] (0.2,3.9) rectangle (3,4.3);
+        \node[white] at (1.6,4.1) {\scriptsize TITLE};
+        \foreach \x in {0.2,1.25,2.3} {
+            \draw[fill=white,thick] (\x,0.2) rectangle ++(0.85,3.5);
+            \foreach \y in {0.5,1.2,2.0,2.8} {
+                \draw[gray] (\x+0.1,\y) -- ++(0.65,0);
+            }
+        }
+        \node at (1.6,-0.35) {\small A1 Portrait};
+    \end{tikzpicture}
+
+\end{columns}
+
+\end{frame}
+
+% ------------------------------------------------
+\begin{frame}{Poster Header}
+
+The poster header should identify the institution, course, and project.
+
+\begin{block}{Recommended header order}
+\centering
+\textbf{Yeditepe University}\\
+Faculty of Engineering and Natural Sciences\\
+Department of Mechanical Engineering\\[2mm]
+\textbf{ME101 -- Introduction to Mechanical Engineering}\\[2mm]
+Project Title\\
+Group Name -- Student Names
+\end{block}
+
+Include the university logo in the header.
+
+The project title should be short, informative, and related to the
+experimental study.
+
+\end{frame}
+
+% ------------------------------------------------
+\begin{frame}{Recommended Poster Sections}
+
+\begin{description}
+  \item[1. Background / Theory]
+    Introduce the spring system and the physical principles.
+  \item[2. Experimental Apparatus]
+    Show the equipment and experimental setup.
+  \item[3. Experimental Procedure]
+    Explain how static and dynamic measurements were performed.
+  \item[4. Results]
+    Present measured data, tables, and graphs.
+  \item[5. Analysis and Calculations]
+    Explain how the spring constant was determined.
+  \item[6. Error Analysis / Discussion]
+    Discuss uncertainty, deviations, and possible error sources.
+  \item[7. Conclusion]
+      Summarize the main findings.
+  \item[References]
+      Provide the references cited in your poster using the BibTeX method.
+  \item[Appendix. Proof of Data]
+      Provide a QR code to your data repository.
+\end{description}
+
+\end{frame}
+
+% ------------------------------------------------
+\begin{frame}{Organizing the Poster}
+
+A poster should have a logical reading order.
+
+\begin{columns}[T]
+    \column{0.32\textwidth}
+    \begin{block}{Column 1}
+        \textbf{Introduction}
+
+        Background / Theory
+
+        Experimental Apparatus
+    \end{block}
+
+    \column{0.32\textwidth}
+    \begin{block}{Column 2}
+        \textbf{Method}
+
+        Experimental Procedure
+
+        Results
+    \end{block}
+
+    \column{0.32\textwidth}
+    \begin{block}{Column 3}
+        \textbf{Discussion}
+
+        Analysis
+
+        Error Analysis
+
+        Conclusion
+    \end{block}
+\end{columns}
+
+\vspace{3mm}
+
+\begin{alertblock}{Design principle}
+The reader should be able to understand the order of the poster without
+having to search for the next section.
+\end{alertblock}
+
+\end{frame}
+
+% ------------------------------------------------
+\begin{frame}{Typography and Readability}
+
+Use a limited number of font families and maintain a clear hierarchy.
+
+\begin{center}
+\begin{tabular}{lr}
+\toprule
+\textbf{Element} & \textbf{Suggested A1 font size}\\
+\midrule
+Poster title & 80--120 pt\\
+Section headings & 40--60 pt\\
+Main text & 32--42 pt\\
+Figure/table titles & 28--36 pt\\
+Captions & 24--28 pt\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{itemize}
+    \item Use no more than two font families.
+    \item Avoid long paragraphs.
+    \item Use bullet points where appropriate.
+    \item Keep text and background contrast high.
+    \item Do not reduce font size simply to fit more text.
+\end{itemize}
+
+\end{frame}
+
+% ------------------------------------------------
+\begin{frame}{Color and Visual Design}
+
+\begin{columns}[T]
+    \column{0.5\textwidth}
+
+    \textbf{Recommended practices}
+
+    \begin{itemize}
+        \item Use two or three main colors.
+        \item Use a clean, light background.
+        \item Keep section heading styles consistent.
+        \item Use color to highlight important information.
+        \item Maintain sufficient whitespace.
+    \end{itemize}
+
+    \column{0.45\textwidth}
+
+    \textbf{Example color palette}
+
+    \begin{tikzpicture}
+        \foreach \y/\c/\t in {
+            0/YeditepeBlue/Primary,
+            -0.8/AccentRed/Accent,
+            -1.6/LightBlue/Background
+        } {
+            \fill[\c] (0,\y) rectangle (2.4,\y+0.55);
+            \node[right] at (2.6,\y+0.27) {\small \t};
+        }
+    \end{tikzpicture}
+
+\end{columns}
+
+\end{frame}
+
+% ------------------------------------------------
+\begin{frame}{Figures, Tables, and Graphs}
+
+Visual elements should communicate information rather than decorate
+the poster.
+
+\begin{itemize}
+    \item Use clear photographs of the experimental apparatus.
+    \item Include axis labels and units in every graph.
+    \item Use readable legends.
+    \item Number and title figures and tables.
+    \item Add a short explanation below each important visual.
+    \item Use sufficiently high-resolution images (150--300 dpi).
+\end{itemize}
+
+\begin{alertblock}{For your experiment}
+A graph of displacement versus time should show the measured motion and
+the fitted function. Clearly distinguish experimental data from the
+theoretical or fitted curve.
+\end{alertblock}
+
+\end{frame}
+
+% ------------------------------------------------
+\begin{frame}{Example: Damped Spring Motion}
+
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    width=0.88\textwidth,
+    height=5.2cm,
+    xlabel={Time (s)},
+    ylabel={Displacement (m)},
+    xmin=0,xmax=5,
+    ymin=-0.06,ymax=0.06,
+    grid=major,
+    legend pos=north east,
+    legend style={font=\small}
+]
+\addplot[red,thick,domain=0:5,samples=200]
+    {0.05*exp(-0.35*x)*cos(deg(2*pi*1.2*x))};
+\addlegendentry{Fitted function}
+
+\addplot[
+    only marks,
+    mark=*,
+    mark size=1.5pt,
+    black
+]
+coordinates {
+(0.00,0.050) (0.20,0.006) (0.40,-0.032)
+(0.60,-0.019) (0.80,0.018) (1.00,0.028)
+(1.20,-0.003) (1.40,-0.024) (1.60,-0.010)
+(1.80,0.015) (2.00,0.016) (2.20,-0.004)
+(2.40,-0.012) (2.60,-0.006) (2.80,0.009)
+(3.00,0.008) (3.20,-0.004) (3.40,-0.006)
+(3.60,-0.003) (3.80,0.004) (4.00,0.003)
+(4.20,-0.002) (4.40,-0.002) (4.60,0.001)
+(4.80,0.001) (5.00,-0.001)
+};
+\addlegendentry{Experimental data}
+\end{axis}
+\end{tikzpicture}
+
+\vspace{2mm}
+\small
+Illustrative data only. Replace these points and the fitted function
+with your own experimental results.
+
+\end{frame}
+
+% ------------------------------------------------
+\begin{frame}{Tables and Numerical Results}
+
+Tables should be compact and easy to read.
+
+\begin{center}
+\begin{tabular}{ccc}
+\toprule
+\textbf{Mass (kg)} & \textbf{Extension (m)} & \textbf{Force (N)}\\
+\midrule
+0.05 & 0.025 & 0.491\\
+0.10 & 0.049 & 0.981\\
+0.15 & 0.074 & 1.472\\
+0.20 & 0.098 & 1.962\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{3mm}
+
+\begin{block}{Example calculation}
+For a static spring experiment:
+
+\[
+F = kx
+\]
+
+\[
+k = \frac{F}{x}
+\]
+
+The spring constant can also be determined from the slope of the
+force--extension graph.
+\end{block}
+
+\small
+All numerical values are illustrative and must be replaced with
+experimental measurements.
+
+\end{frame}
+
+% ------------------------------------------------
+\begin{frame}{Analysis and Error Discussion}
+
+Your analysis should explain how the results were obtained.
+
+\textbf{Possible items to discuss:}
+
+\begin{itemize}
+    \item Static spring constant from the force--extension relationship.
+    \item Dynamic spring constant from the oscillation period.
+    \item Comparison of static and dynamic results.
+    \item Differences between experimental and theoretical values.
+    \item Measurement uncertainty and possible systematic errors.
+\end{itemize}
+
+\begin{block}{Dynamic method}
+For an ideal mass--spring system:
+
+\[
+T = 2\pi\sqrt{\frac{m}{k}}
+\qquad
+k = \frac{4\pi^2m}{T^2}
+\]
+\end{block}
+
+Explain the physical meaning of the results instead of only listing
+calculated values.
+
+\end{frame}
+
+\begin{frame}{Proof of Data}
+\begin{itemize}
+  \item Your poster should include an Appendix (at the end) which is called ``Proof of Data''.
+  \item You should collect all your data (including the video and image files, the tracker CSV file, and the gnuplot script used for fitting) into a FOLDER
+  \item Select a public data repository to create a digital object identifier (DOI) number for your data:
+    \begin{itemize}
+     \item https://zenodo.org
+     \item htpps://figshare.com
+    \end{itemize}
+  \item Create a new profile or use your existing one.
+  \item Upload the ZIP file of the FOLDER where all your data is located.
+  \item Create a DOI from your upload.
+  \item Copy the link to the DOI and create a QR image to this link.
+  \item Put the QR image into your poster.
+\end{itemize}
+\end{frame}
+% ------------------------------------------------
+\begin{frame}{Common Poster Design Problems}
+
+\begin{columns}[T]
+    \column{0.48\textwidth}
+
+    \textbf{Avoid}
+
+    \begin{itemize}
+        \item Excessive text.
+        \item Very small fonts.
+        \item Low-resolution images.
+        \item Unlabeled graphs.
+        \item Inconsistent formatting.
+        \item Too many colors.
+    \end{itemize}
+
+    \column{0.48\textwidth}
+
+    \textbf{Prefer}
+
+    \begin{itemize}
+        \item Short explanations.
+        \item Clear section hierarchy.
+        \item Large, readable figures.
+        \item Labeled axes and units.
+        \item Consistent visual style.
+        \item Balanced whitespace.
+    \end{itemize}
+
+\end{columns}
+
+\end{frame}
+
+% ------------------------------------------------
+\begin{frame}{Introduction to LaTeX and Overleaf}
+
+LaTeX is a document preparation system commonly used for scientific
+and technical documents.
+
+\begin{itemize}
+    \item Overleaf is an online LaTeX editor.
+    \item Documents are written using commands.
+    \item The source file is compiled to generate a PDF.
+    \item Formatting is controlled by document classes and packages.
+\end{itemize}
+
+\begin{block}{Basic workflow}
+Create project $\rightarrow$ Edit \texttt{main.tex}
+$\rightarrow$ Compile $\rightarrow$ Review PDF
+$\rightarrow$ Correct source $\rightarrow$ Compile again
+\end{block}
+
+\end{frame}
+
+% ------------------------------------------------
+\begin{frame}[fragile]{Basic LaTeX Commands}
+
+\begin{lstlisting}[language={[LaTeX]TeX}]
+\documentclass{article}
+
+\title{My Poster}
+\author{Group Name}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+
+This is a paragraph.
+
+\begin{itemize}
+    \item First point
+    \item Second point
+\end{itemize}
+
+\begin{equation}
+    F = kx
+\end{equation}
+
+\end{document}
+\end{lstlisting}
+
+\end{frame}
+
+% ------------------------------------------------
+\begin{frame}[fragile]{Useful LaTeX Commands for Posters}
+
+\begin{lstlisting}[language={[LaTeX]TeX}]
+% Add an image
+\includegraphics[width=0.8\linewidth]{setup.png}
+
+% Add a table
+\begin{tabular}{cc}
+Mass & Extension \\
+0.05 & 0.025 \\
+0.10 & 0.049
+\end{tabular}
+
+% Add an equation
+\[
+k = \frac{F}{x}
+\]
+
+% Add a section
+\section{Experimental Procedure}
+
+% Add a bullet list
+\begin{itemize}
+    \item First step
+    \item Second step
+\end{itemize}
+\end{lstlisting}
+
+\end{frame}
+
+% ------------------------------------------------
+\begin{frame}{Preparing Your Poster in Overleaf}
+
+\begin{enumerate}
+    \item Open Overleaf and create a new blank project.
+    \item Create or upload the A1 poster template.
+    \item Add your own figures and photographs.
+    \item Replace the example text with your own content.
+    \item Replace illustrative data with your measurements.
+    \item Compile the document and inspect the PDF.
+    \item Correct layout and readability problems.
+\end{enumerate}
+
+\begin{alertblock}{Important}
+Do not change the poster dimensions. The required output is an A1 poster.
+\end{alertblock}
+
+\end{frame}
+
+% ------------------------------------------------
+\begin{frame}{Poster Preparation Example}
+
+\begin{center}
+    {\LARGE\bfseries Poster Presentation Example}
+
+    \vspace{3mm}
+    {\large Static and Dynamic Determination of the Spring Constant}
+\end{center}
+
+\begin{columns}[T]
+    \column{0.32\textwidth}
+    \begin{block}{Background}
+        The spring constant describes the stiffness of a spring.
+
+        \[
+        F=kx
+        \]
+    \end{block}
+
+    \column{0.32\textwidth}
+    \begin{block}{Method}
+        Measure static extension and record the oscillating mass motion
+        using video analysis.
+    \end{block}
+
+    \column{0.32\textwidth}
+    \begin{block}{Results}
+        Compare the spring constant obtained from static and dynamic
+        measurements.
+    \end{block}
+\end{columns}
+
+\begin{center}
+    \textbf{The following A1 template provides the structure and
+    formatting for your own poster.}
+\end{center}
+
+\end{frame}
+
+% ------------------------------------------------
+\begin{frame}[fragile]{A1 Poster Template: Document Setup}
+
+The poster is a separate LaTeX project. It uses the
+\texttt{beamerposter} package.
+
+\begin{lstlisting}[language={[LaTeX]TeX}]
+\documentclass[final]{beamer}
+
+\usepackage[
+    size=a1,
+    orientation=portrait,
+    scale=1.0
+]{beamerposter}
+
+\usetheme{default}
+
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\end{lstlisting}
+
+\begin{alertblock}{Use the companion file}
+The complete A1 poster source is provided separately as
+\texttt{ME101\_A1\_Poster\_Template.tex}.
+\end{alertblock}
+
+\end{frame}
+
+% ------------------------------------------------
+\begin{frame}{Final Checklist}
+
+Before submitting your poster, check that:
+
+\begin{itemize}
+    \item The poster is A1 size and portrait orientation.
+    \item The university, faculty, department, and course information
+    are included.
+    \item All required sections are present.
+    \item Figures and tables have titles and explanations.
+    \item Graphs include labels, units, and legends.
+    \item The text is readable from a reasonable distance.
+    \item The poster has a consistent visual style.
+    \item All illustrative examples have been replaced with your own
+    experimental results.
+    \item The final PDF has been inspected for layout problems.
+\end{itemize}
+
+\end{frame}
+
+% ------------------------------------------------
+\begin{frame}
+    \centering
+    \Huge Questions?
+
+    \vspace{8mm}
+    \Large ME101 -- Introduction to Mechanical Engineering
+
+    \vspace{3mm}
+    \normalsize Yeditepe University
+\end{frame}
+
+\end{document}
