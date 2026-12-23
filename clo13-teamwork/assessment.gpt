@@ -1,0 +1,163 @@
+I think the Moodle **Peer Work** activity is particularly well suited to this exercise. In fact, I would use it not merely to distribute a group assignment grade according to individual contributions, but as a structured exercise in professional teamwork and self-reflection.
+
+There is an important distinction I would make in designing it:
+
+- **Product assessment:** How good was the group's experimental report and poster?
+- **Process assessment:** How effectively did each student contribute to the group's work?
+
+The instructor should primarily assess the first, while the Peer Work activity can help assess the second.
+
+For your introductory mechanical engineering course, I would recommend a relatively simple assessment framework, with five or six criteria, using a five-point Likert scale. Since the students are freshmen, the criteria should be concrete and understandable rather than overly abstract.
+
+## **1. Proposed assessment criteria**
+
+I would use the following six criteria.
+
+| Criterion                           | What students should evaluate                                                                                             |
+| ----------------------------------- | --------------------------------------------------------------------------------------------------------------------------|
+| 1. Participation and commitment     | Did the student actively participate in the group's activities and discussions?                                           |
+| 2. Responsibility and due diligence | Did the student complete assigned tasks carefully and take responsibility for the quality of their work?                  |
+| 3. Time management                  | Did the student complete assigned tasks on time and respect the group's schedule?                                         |
+| 4. Technical contribution           | Did the student contribute meaningfully to the experimental work, mechanical calculations, or interpretation of results?  |
+| 5. Communication and collaboration  | Did the student communicate effectively, listen to others, share information, and contribute to resolving difficulties?   |
+| 6. Initiative and problem solving   | Did the student demonstrate initiative, identify problems, and suggest or implement solutions?                            |
+
+These criteria deliberately avoid evaluating students solely according to the quantity of work they performed. A student who identifies an error in the experimental procedure, for example, may have made a very valuable contribution even if they did not perform the largest share of the calculations.
+
+## **2. Suggested five-point rating scale**
+
+I would use a scale with descriptive levels rather than simply asking students to assign numbers.
+
+| Score | Description                                                      |
+| ----- | ---------------------------------------------------------------- |
+| 5     | Excellent – consistently exceeded expectations                   |
+| 4     | Very good – made a strong and reliable contribution              |
+| 3     | Satisfactory – fulfilled the expected responsibilities           |
+| 2     | Below expectations – contribution was inconsistent or incomplete |
+| 1     | Poor – made very limited contribution                            |
+
+I would also provide an option for *Not applicable / insufficient opportunity to observe*, if the plugin permits a custom scale with that option.
+
+The descriptions are important. Otherwise, students may interpret a score of 3 as a negative assessment when it actually represents satisfactory performance.
+
+## **3. Incorporating the students' working positions**
+
+This is an interesting aspect of your course. The secretary, speaker, and analyst positions give you an opportunity to make teamwork responsibilities more explicit.
+
+I would not introduce entirely separate grading criteria for each position. Instead, I would provide students with examples of what good performance looks like in each role.
+
+[Elektrotechniek associate degree in deeltijd | Praktische info](https://images.openai.com/static-rsc-4/ZmAzMD9278rwPWOW0Whd_gW703wb64pPbtiJWKXstB1UKf7lfJpmiD63nqpNRbZPKhnfHxAxtqgvZs1QsW0zG5SRQN3OPwFoqqdE3opjFk5Rmr36PEMUioowSxI4V0Wk7aZwG-UFSceI-2T_0tQPbtQk-IPy3rHipy2-x6R8k8I?purpose=inline)
+
+**Secretary**
+
+- Maintains records of group decisions and progress.
+- Organizes experimental data and documentation.
+- Coordinates report preparation and ensures that contributions are recorded.
+- Keeps track of deadlines and agreed tasks.
+
+**Speaker**
+
+- Communicates the group's work clearly.
+- Explains the experiment, methodology, and findings.
+- Participates in poster preparation and presentation.
+- Represents the group effectively during discussions.
+
+**Analyst**
+
+- Processes the tracked pixel-coordinate data.
+- Performs calculations and determines the mechanical parameter.
+- Checks the validity and consistency of results.
+- Contributes to the technical interpretation of the experiment.
+
+**Manager**
+
+- Coordinates the group's activities and distributes responsibilities.
+- Monitors progress and deadlines.
+- Encourages participation and resolves coordination difficulties.
+- Ensures that the final report and poster are completed coherently.
+
+One important consideration: if the manager is a separate student, I would assess that student using exactly the same six criteria, with particular attention to coordination and initiative. If the manager is an additional responsibility assigned to one of the three positions, the same principle applies.
+
+The roles should not become rigid boundaries. For example, the analyst should not be exempt from contributing to the report, nor should the speaker be exempt from understanding the technical content.
+
+## **4. How I would configure the Moodle Peer Work activity**
+
+The [Moodle Peer Work documentation](https://docs.moodle.org/405/en/Peerwork_Activity?utm_source=chatgpt.com) describes a system in which each student evaluates the contributions of their group members against instructor-defined criteria.
+
+I would configure it as follows:
+
+1. **Groups:** Create the groups in Moodle before adding the activity. Make sure each group corresponds to the actual working group used during the semester.
+2. **Assessment criteria:** Enter the six criteria above.
+3. **Rating scale:** Use the five-point scale with descriptive performance levels.
+4. **Comments:** Enable written justifications. I would particularly encourage students to provide at least one example supporting their assessment.
+5. **Self-assessment:** Enable it if available in your version. It is useful to compare how students perceive their own contributions with how their colleagues perceive them.
+6. **Deadline:** Give students a defined period to complete their assessments, perhaps one week.
+7. **Privacy:** Keep individual ratings and comments confidential until all assessments have been submitted and reviewed.
+
+The plugin supports configurable criteria, rating scales, comments, privacy settings, and calculation of individual grades from peer assessments.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://docs.moodle.org\&sz=32)
+
+
+## **5. How to incorporate the assessment into the course grade**
+
+I would be cautious about allowing peer assessment to dominate the final grade, particularly in a freshman course.
+
+My suggestion would be to separate the grade into two components:
+
+**Suggested grading structure**
+
+**Quality of group deliverables**
+
+# **85%**
+Instructor assessment of the experiment, report, calculations, and poster.
+
+**Individual contribution**
+
+# **15%**
+Peer assessment through Moodle Peer Work, reviewed by the instructor.
+
+These percentages are illustrative, not a requirement of the plugin.
+
+I would also inspect the peer-assessment results before releasing grades. In groups of three, one unusually low or high rating can have a substantial influence on the outcome. The plugin allows instructors to revise individual grades when necessary.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://docs.moodle.org\&sz=32)
+
+
+## **6. One additional suggestion: assess the whole semester, not just the final poster**
+
+Since the students have completed several different tasks, I would explicitly ask them to consider the entire semester when evaluating their colleagues.
+
+For example, the assessment instructions could say:
+
+> Consider your colleagues' contributions throughout the semester, including the experimental activity, tracking and processing of motion data, mechanical calculations, preparation of the LaTeX report, and preparation of the final poster. Evaluate their overall contribution rather than judging them solely on their performance during the final stages of the project.
+
+I would also suggest including one open-ended question:
+
+**What was the most valuable contribution this student made to the group's work?**
+
+And perhaps another:
+
+**What is one aspect of this student's teamwork that could be improved in future projects?**
+
+These questions can be more educationally valuable than the numerical scores themselves.
+
+One technical point worth remembering: Peer Work records students' assessments; it does not independently monitor when they completed tasks or how much work they actually performed. Therefore, time management and due diligence are necessarily based on peer observations. You could strengthen this by asking the secretary or manager to maintain a simple record of task assignments and completion dates throughout the semester.
+
+## **7. A possible implementation sequence**
+
+I would organize the activity in three stages:
+
+| Stage | Activity                                                                                | Timing |
+| ----- | --------------------------------------------------------------------------------------- | ------ |
+| 1     | Students complete their group project and submit the final poster.                      | Week 1 |
+| 2     | Each student evaluates all group members, including themselves if enabled.              | Week 2 |
+| 3     | Instructor reviews peer assessments, adjusts grades if necessary, and releases results. | Week 3 |
+
+**My overall recommendation:** Treat this as an introduction to professional teamwork assessment, rather than simply a mechanism for identifying students who did not work sufficiently.
+
+For freshman engineering students, learning to evaluate collaboration, responsibility, communication, and technical contribution is itself an important learning outcome.
+
+You can find further implementation details in the [Moodle Peerwork documentation](https://docs.moodle.org/501/en/Peerwork_Activity?utm_source=chatgpt.com) and the [Edinburgh Napier teaching guide](https://blogs.napier.ac.uk/learningtechnologyhub/peer-work/?utm_source=chatgpt.com).
+
+I would be happy to develop the six criteria into a ready-to-enter Moodle Peer Work assessment rubric, including the exact questions and five descriptive rating levels for each criterion.
